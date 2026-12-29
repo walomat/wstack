@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pullr"
+  short_description: "Find an issue worth fixing, prove the fix, follow the PR"
+  default_prompt: "Use $pullr to find an issue worth fixing in owner/repo with --discover."
